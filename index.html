@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    background: #f4f7fb;
+    font-family: Arial;
+}
+
+/* Common Row Styles */
+.slider-row {
+    display: flex;
+    gap: 40px;
+    padding: 20px 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+/* Logo size */
+.slider-row img {
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Row 1 – Left to Right */
+.row1 {
+    animation: moveRight 18s linear infinite;
+}
+
+/* Row 2 – Right to Left */
+.row2 {
+    animation: moveLeft 18s linear infinite;
+}
+
+/* Row 3 – Left to Right */
+.row3 {
+    animation: moveRight 18s linear infinite;
+}
+
+/* Keyframes */
+@keyframes moveRight {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+@keyframes moveLeft {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ROW 1 -->
+<div class="slider-row row1">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/moneytap_d5a6c9d532.svg">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/paytm_a5c1ce2bc6.svg">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/simplilearn_f8af8de923.svg">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/sharechat_23a9923a34.svg">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/ajio_a16cd7a85b.svg">
+</div>
+
+<!-- ROW 2 -->
+<div class="slider-row row2">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/globallogic_c30eb641f7.svg">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/My_Jio_For_Everything_Jio_5dd9635cab.webp">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/swiggy_bc1b88842e.svg">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/capgemini_31a863e94f.svg">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/ibm_795b5429ee.svg">
+</div>
+
+<!-- ROW 3 -->
+<div class="slider-row row3">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/homelane_e9cadd0c3c.svg">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/image_1600_789c48ace6.webp">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/Hogarth_Studios_Screen_RGB_Black_v2_120594e944.png">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/Rectangle_22689_b09029d4ae.webp">
+    <img src="https://masai-website-images.s3.ap-south-1.amazonaws.com/image_1583_d3e798921d.webp">
+</div>
+
+</body>
+</html>
